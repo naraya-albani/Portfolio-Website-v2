@@ -1,0 +1,10 @@
+target
+node_modules
+public/build
+.git
+.env
+.env.*
+storage/logs/*
+storage/framework/sessions/*
+storage/framework/cache/*
+.vercel
